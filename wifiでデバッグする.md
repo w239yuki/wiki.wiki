@@ -1,6 +1,6 @@
 `
 adb tcpip 5555  
-adb connect <IP>
+adb connect
 `
 
 上記を行うと、Android側にUSBデバッグの許可ダイアログがでると思います。
