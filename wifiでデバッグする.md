@@ -1,5 +1,5 @@
 `adb tcpip 5555`<br/>
-`adb connect`
+`adb connect <ip address>`
 
 上記を行うと、Android側にUSBデバッグの許可ダイアログがでると思います。
 「このPCを常に許可する」のチェックボックスをONにしてからOKを押して下さい。
