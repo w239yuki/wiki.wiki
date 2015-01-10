@@ -1,5 +1,5 @@
 `
-adb tcpip 5555
+adb tcpip 5555<br/>
 adb connect <IP>
 `
 
