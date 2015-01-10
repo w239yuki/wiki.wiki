@@ -1,1 +1,3 @@
 new page!
+
+[[child page]]
