@@ -6,5 +6,6 @@ Welcome to the wiki wiki!
 
 [[Android関連]]
 
+[[セミナー・カンファレンス感想]]
 
 ***
